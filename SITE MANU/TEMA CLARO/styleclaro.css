@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Teachers:ital,wght@0,400..800;1,400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Questrial&display=swap');
+
+.cores{
+    color: #f5e8da;
+    color: #ce8ca5;
+     color: #2b192e;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    font-family:"Questrial", sans-serif;;
+}
+
+h3 {
+    font-family: "Teachers", sans-serif;
+    font-optical-sizing: auto;
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.cabecalho h3{
+    font-size: 150px;
+    color:#2b192e;
+}
+
+.cabecalho h1{
+    font-family: "Teachers", sans-serif;
+    font-size: 15px;
+    color: #2b192e;
+}
+
+.cabecalho p {
+    color: #2b192e;
+}
+
+.cabecalho img {
+    width: 40%;
+    height: 50%;
+    margin-left: 20px;
+}
+
+.ladoesquedo {
+    text-align: center;
+    margin-right: 200px;
+}
+
+.menu{
+    background-color: #f5e8da;
+
+    text-align: center;
+    border-left: solid 10px #ce8ca5;
+    border-right: solid 10px #ce8ca5;   
+    padding: 20px;
+}
+
+.menu a{
+    font-family: "Teachers", sans-serif;
+    text-decoration: none;
+    font-weight: bold;
+    color: #2b192e;
+    border-left: solid 5px #ce8ca5;
+    margin-left: 50px;
+    padding: 5px;
+    
+}
+
+
+.conteudo{
+    background-color: #2b192e;
+    color: #f5e8da;
+    padding: 20px;
+}
+
+.sobremim{
+    padding: 40px;
+    margin-bottom: 20px;
+}
+
+.sobremim h2{
+    font-size: 60px;
+    font-family:"Teachers", sans-serif;
+    display: inline-block; 
+    border-bottom: 4px solid #ce8ca5; 
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.sobremim p{
+    padding: 40px;
+}
+
+
+.programacao {
+    padding: 40px;
+    display: flex;
+}
+
+.programacao_titulo h2{
+    font-size: 60px;
+    margin-left: 40px;
+    font-family:"Teachers", sans-serif;
+    display: inline-block; 
+    border-bottom: 4px solid #ce8ca5; 
+    padding-bottom: 5px;
+    margin-bottom: 5px;
+}
+
+.lado1, .lado2, .lado3{
+    padding: 40px;
+    border-radius: 5px;
+    border: solid 5px #ce8ca5;
+    background-color: #f5e8da;
+    color: #2b192e;
+    justify-content: space-between;
+    margin: 20px;
+}
+
+.botao{
+    font-family: "Teachers", sans-serif;
+    background-color: #2b192e;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #f5e8da;
+    padding: 12px 20px;
+    font-weight: 600;
+    display: inline-block;  /* Garante que o botão não sobreponha outros elementos */
+    margin-top: 10px;       /* Dá espaço entre o texto e o botão */
+}
+
+.botao:hover{
+    background-color: #ce8ca5;
+    color: #2b192e;
+}
